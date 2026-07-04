@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AKIDA Portfolio</title>
+    <meta name="description" content="AKIDA portfolio framework with red card and video placeholders." />
+    <link rel="stylesheet" href="styles.css?v=20260703-deploy-ready" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <section class="intro" data-intro>
+      <div class="intro__mark">
+        <span>AKIDA</span>
+        <small>PORTFOLIO</small>
+      </div>
+      <button class="outline-button intro__enter" type="button" data-enter>
+        <span>ENTER</span>
+      </button>
+      <div class="intro__guide">
+        <p>Hold and drag to navigate the content</p>
+        <p>Scroll to unlock the immersive film experience</p>
+        <p>Click on left-side menu to Quick navigate Films</p>
+        <p>Use the right menu for seamless navigation</p>
+        <p>Click 'Explore' to view detailed case studies</p>
+      </div>
+    </section>
+
+    <main class="app" data-app>
+      <nav class="brand" aria-label="Home">
+        <a href="#home" aria-label="Home">
+          <span>AKIDA</span>
+          <small>PORTFOLIO</small>
+        </a>
+      </nav>
+
+      <section class="hero" aria-label="Film gallery">
+        <div class="hero__media" data-hero-media aria-hidden="true">
+          <div class="video-placeholder">
+            <span></span>
+          </div>
+          <div class="work-reel" data-work-reel></div>
+        </div>
+        <div class="hero__shade"></div>
+
+        <aside class="award-badge" aria-label="Project highlight">
+          <strong data-award-year></strong>
+          <span data-award-lines></span>
+          <small>AKIDA</small>
+        </aside>
+
+        <div class="film-meta" aria-live="polite">
+          <p class="film-meta__category" data-category></p>
+          <h1 data-title></h1>
+          <dl class="film-meta__table">
+            <div>
+              <dt>Director</dt>
+              <dd data-director></dd>
+            </div>
+            <div>
+              <dt>Year</dt>
+              <dd data-year></dd>
+            </div>
+            <div>
+              <dt>Category</dt>
+              <dd data-category-line></dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="review-stack" aria-label="Critical response" data-reviews></aside>
+
+        <button class="explore" data-link type="button">
+          <span>Explore</span>
+          <span aria-hidden="true">-&gt;</span>
+        </button>
+
+        <div class="ticket" aria-label="Current film and navigation">
+          <button class="ticket__active" type="button" data-menu-toggle aria-expanded="false">
+            <span class="ticket__swatch" data-ticket-thumb aria-hidden="true"></span>
+            <span data-ticket-title></span>
+            <span aria-hidden="true" class="ticket__chevron">⌄</span>
+          </button>
+          <div class="ticket__info">
+            <span data-ticket-category></span>
+            <span data-ticket-year></span>
+            <span data-ticket-min></span>
+          </div>
+          <button class="ticket__hamburger" type="button" data-main-toggle aria-label="Open main menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <div class="film-menu" data-film-menu hidden>
+          <p data-film-count>8/8</p>
+          <div data-film-list></div>
+        </div>
+
+        <div class="main-menu" data-main-menu hidden>
+          <button type="button" data-route="work">Work</button>
+          <button type="button" data-route="about">About</button>
+          <button type="button" data-route="contact">Contact</button>
+          <small>Portfolio / Selected Work / 2026</small>
+          <small>Shanghai / Moving Image / Visual Design</small>
+        </div>
+
+        <div class="thumb-rail" data-rail aria-label="Films"></div>
+
+        <section class="page-view" data-page hidden aria-label="Embedded placeholder page">
+          <button class="page-view__close" type="button" data-page-close aria-label="Back to gallery">BACK</button>
+          <div class="page-view__ticket">
+            <span data-page-count>001</span>
+            <strong data-page-kind>CASE FILE</strong>
+          </div>
+          <div class="page-view__content">
+            <p class="page-view__eyebrow" data-page-eyebrow></p>
+            <h2 data-page-title></h2>
+            <div class="page-view__grid" data-page-grid></div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js?v=20260703-deploy-ready"></script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "siena-film-clone",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "/Users/akida/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node scripts/verify.mjs && /Users/akida/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node scripts/audit-assets.mjs",
+    "audit": "/Users/akida/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node scripts/audit-assets.mjs",
+    "compress:videos": "bash scripts/compress-videos.sh"
+  }
+}
